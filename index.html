@@ -56,16 +56,17 @@
       <p class="eyebrow">Operations Research Scientist</p>
       <h1>Hi, I'm <span class="accent">Reza Ghorbani Saber</span></h1>
       <p class="lead">
-        I'm a PhD researcher in the Department of Industrial Engineering and Product Design at
+        I'm a PhD researcher in the Department of Industrial Systems Engineering and Product Design at
         <strong>Ghent University</strong> and <strong>Flanders Make</strong>. My research brings human operators into
         production scheduling: flexible job shops where machines, skilled workers, shift rules and uncertain
         processing times all shape the plan. I develop <strong>exact and decomposition methods</strong>,
         <strong>metaheuristics</strong> and <strong>stochastic optimization</strong> approaches that scale to
-        industrial instances.
+        industrial instances. My thesis has been submitted, and I will defend it in April 2027.
       </p>
       <div class="hero__cta">
         <a href="#contact" class="btn btn--primary"><i class="fa-solid fa-paper-plane"></i> Get in touch</a>
-        <a href="cv/RezaGhorbaniSaber_CV.pdf" data-goatcounter-click="cv-download" data-goatcounter-title="CV download (hero)" class="btn btn--ghost" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down"></i> Download CV</a>
+        <a href="cv/RezaGhorbaniSaber_CV_Academic.pdf" data-goatcounter-click="cv-download" data-goatcounter-title="Academic CV download (hero)" class="btn btn--ghost" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down"></i> Academic CV</a>
+        <a href="cv/RezaGhorbaniSaber_CV.pdf" data-goatcounter-click="cv-download" data-goatcounter-title="Industry CV download (hero)" class="btn btn--ghost" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down"></i> Industry CV</a>
       </div>
       <div class="socials">
         <a href="https://scholar.google.com/citations?user=zcHJ3dAAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
@@ -125,7 +126,7 @@
         <h3>Dual-resource constrained flexible job shop</h3>
         <p>Each operation needs an eligible machine <em>and</em> a qualified operator, and is sequenced on both.</p>
         <p class="project__methods"><strong>Methods:</strong> Logic-Based Benders Decomposition with CP and tabu search; a joint neighbourhood in which one move changes both the machine and the operator of an operation.</p>
-        <p class="project__result"><i class="fa-solid fa-chart-line"></i><span>Average optimality gap cut from <strong>37% to 6%</strong> on 262 benchmark instances; the standalone tabu search gets within <strong>0.2%</strong> of one-hour CP solutions.</span></p>
+        <p class="project__result"><i class="fa-solid fa-chart-line"></i><span>Average optimality gap cut from <strong>36% to 6%</strong> on 262 benchmark instances; the standalone tabu search gets within <strong>0.2%</strong> of one-hour CP solutions.</span></p>
         <div class="project__links">
           <a href="https://github.com/rezaghorbanisaber/DRCFJSP" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Instances, outputs &amp; results</a>
         </div>
@@ -149,12 +150,12 @@
       <article class="project reveal">
         <div class="project__head">
           <span class="project__tag">Uncertainty</span>
-          <span class="status status--wip">In progress</span>
+          <span class="status status--wip">In preparation</span>
         </div>
         <h3>Stochastic flexible job shop</h3>
         <p>Processing times vary with human-related factors, so a schedule has to perform well across many realisations, not just on average.</p>
         <p class="project__methods"><strong>Methods:</strong> two-stage stochastic programming with SAA; expected makespan, makespan service level and CVaR; Benders decomposition with critical-path cuts; a measure-aware stochastic tabu search.</p>
-        <p class="project__result"><i class="fa-solid fa-shield-halved"></i><span>Risk-aware schedules that account for unfavourable processing-time outcomes, with bounds from exact decomposition.</span></p>
+        <p class="project__result"><i class="fa-solid fa-shield-halved"></i><span>Out of sample, the stochastic schedules beat the deterministic schedule in <strong>95%</strong> of the cases; the tabu search reaches <strong>98%</strong> of the proved optima. Paper in preparation for the <em>European Journal of Operational Research</em>.</span></p>
       </article>
     </div>
   </div>
@@ -211,11 +212,11 @@
     </header>
     <ol class="timeline">
       <li class="timeline__item reveal">
-        <span class="timeline__date">2022 – Present</span>
+        <span class="timeline__date">2022 – 2027</span>
         <h3>PhD in Industrial Engineering and Operations Research</h3>
         <p class="timeline__org"><i class="fa-solid fa-building-columns"></i> Ghent University · Ghent, Belgium</p>
         <p>Thesis: <em>Flexible Job Shop Scheduling Problem with Human-Resource Side Constraints</em></p>
-        <p class="timeline__sub">Supervisors: Prof. dr. El-Houssaine Aghezzaf &amp; Prof. dr. Pieter Leyman</p>
+        <p class="timeline__sub">Supervisors: Prof. dr. El-Houssaine Aghezzaf &amp; Prof. dr. Pieter Leyman · Thesis submitted, defense in April 2027</p>
       </li>
       <li class="timeline__item reveal">
         <span class="timeline__date">2016 – 2018</span>
@@ -245,9 +246,10 @@
         <p class="timeline__org"><i class="fa-solid fa-flask"></i> Ghent University &amp; Flanders Make · Ghent, Belgium</p>
         <ul class="bullets">
           <li>Architected and implemented high-performance <strong>C++ scheduling engines</strong> for human-centric Flexible Job Shop Scheduling (FJSP).</li>
-          <li>Formulated deterministic and stochastic optimization models addressing operational uncertainty, workforce side constraints and dual-resource machine/operator allocation.</li>
-          <li>Implemented exact decomposition schemes (<strong>Logic-Based Benders Decomposition</strong>, MIP, CP) and tabu search metaheuristics; the hybrid LBBD approach cuts the average optimality gap from 37% to 6% on 262 benchmark instances.</li>
+          <li>Formulated deterministic and stochastic optimization models addressing operational uncertainty, workforce side constraints and dual-resource machine/operator allocation; for the stochastic FJSP, two-stage stochastic programming with SAA for the expected makespan, service level and CVaR, solved by Benders decomposition and a stochastic tabu search.</li>
+          <li>Implemented exact decomposition schemes (<strong>Logic-Based Benders Decomposition</strong>, MIP, CP) and tabu search metaheuristics; the hybrid LBBD approach cuts the average optimality gap from 36% to 6% on 262 benchmark instances.</li>
           <li>Developed algorithms within the collaborative industry project <strong>S4FMS</strong>, building modular C++ and Python APIs to integrate optimization engines into partner architectures and industrial testbeds, where the operator-timetabling scheduler is being tested.</li>
+          <li>Developing the <strong>Scheduling Lab</strong>, a web application that integrates the engines of all three thesis settings to solve and analyze deterministic and stochastic FJSP instances, schedules and makespan distributions.</li>
           <li>Ran large computational studies on the UGent HPC cluster (Slurm job arrays) and published the instances, solver outputs and statistical tests as open data.</li>
           <li>Interfaced production-grade solvers (Gurobi, IBM ILOG CPLEX, CP Optimizer) with custom C++ data structures and graph-based search routines.</li>
         </ul>
@@ -255,7 +257,7 @@
       <li class="timeline__item reveal">
         <span class="timeline__date">May 2020 – Oct 2021</span>
         <h3>Project Planning and Control Specialist</h3>
-        <p class="timeline__org"><i class="fa-solid fa-industry"></i> Taha Ghaleb Toos Company (TGT Co) · Mashhad, Iran</p>
+        <p class="timeline__org"><i class="fa-solid fa-industry"></i> Taha Ghaleb Toos Company (TGT Co.) · Mashhad, Iran</p>
         <ul class="bullets">
           <li>Directed production planning and resource scheduling across Machine, CNC, Laser Cladding and Assembly shops for <strong>20+ industrial R&amp;D projects</strong>.</li>
           <li>Built an automated MS Access/Excel database and reporting pipeline delivering real-time shop-floor tracking, capacity visibility and financial progress dashboards to executive management.</li>
@@ -338,13 +340,18 @@
       </article>
     </div>
 
-    <h3 class="pubs__group reveal">Under review</h3>
+    <h3 class="pubs__group reveal">Under review &amp; in preparation</h3>
     <div class="pubs">
       <article class="pub pub--pending reveal">
         <div class="pub__meta"><span class="pub__venue">Computers &amp; Operations Research</span><span class="badge">Under review</span></div>
         <h3>A Benders decomposition-based hybrid approach to the dual resource constrained flexible job shop scheduling problem</h3>
         <p class="pub__authors"><strong>Ghorbani Saber, R.</strong>, Leyman, P., &amp; Aghezzaf, E. H.</p>
         <a class="pub__doi" href="https://github.com/rezaghorbanisaber/DRCFJSP" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Data &amp; detailed results</a>
+      </article>
+      <article class="pub pub--pending reveal">
+        <div class="pub__meta"><span class="pub__venue">European Journal of Operational Research</span><span class="badge">In preparation</span></div>
+        <h3>A sample average approximation approach to the stochastic flexible job shop scheduling problem</h3>
+        <p class="pub__authors"><strong>Ghorbani Saber, R.</strong>, Leyman, P., &amp; Aghezzaf, E. H.</p>
       </article>
     </div>
 
@@ -377,9 +384,9 @@
       <h2>Conferences</h2>
     </header>
     <ol class="confs">
-      <li class="conf reveal"><span class="conf__year">2026</span><div><strong><a href="https://onderzoeksschool-beta.nl/beta-symposium-2026/" target="_blank" rel="noopener">Beta Research Symposium</a></strong> <span class="badge">Upcoming</span><p>19 November 2026 · Soesterberg, Netherlands</p></div></li>
-      <li class="conf reveal"><span class="conf__year">2026</span><div><strong>ORBEL — Annual Conference of the Belgian Operational Research Society</strong><p>Leuven, Belgium</p></div></li>
-      <li class="conf reveal"><span class="conf__year">2025</span><div><strong>EURO — European Conference on Operational Research</strong><p>Leeds, United Kingdom</p></div></li>
+      <li class="conf reveal"><span class="conf__year">2026</span><div><strong><a href="https://onderzoeksschool-beta.nl/beta-symposium-2026/" target="_blank" rel="noopener">Beta Research Symposium</a></strong><p>“A Benders Decomposition-Based Hybrid Approach to the Dual Resource Constrained Flexible Job Shop Scheduling Problem”</p><p>19 November 2026 · Soesterberg, Netherlands</p></div></li>
+      <li class="conf reveal"><span class="conf__year">2026</span><div><strong>ORBEL — Annual Conference of the Belgian Operational Research Society</strong><p>“A Decomposition Algorithm for the Integrated Flexible Job Shop Scheduling and Operator Timetabling”</p><p>Leuven, Belgium</p></div></li>
+      <li class="conf reveal"><span class="conf__year">2025</span><div><strong>EURO — European Conference on Operational Research</strong><p>“Integrated Flexible Job Shop Scheduling and Operator Timetabling Problem”</p><p>Leeds, United Kingdom</p></div></li>
       <li class="conf reveal"><span class="conf__year">2024</span><div><strong>INCOM — IFAC Symposium on Information Control Problems in Manufacturing</strong><p>Vienna, Austria · <a href="https://doi.org/10.1016/j.ifacol.2024.09.235" target="_blank" rel="noopener">Paper</a></p></div></li>
       <li class="conf reveal"><span class="conf__year">2023</span><div><strong>APMS — Advances in Production Management Systems</strong><p>Trondheim, Norway · <a href="https://doi.org/10.1007/978-3-031-43688-8_32" target="_blank" rel="noopener">Paper</a></p></div></li>
       <li class="conf reveal"><span class="conf__year">2022</span><div><strong>NOMLC — Netherlands OML Conference</strong><p>Poster presentation · Soesterberg, Netherlands</p></div></li>
@@ -411,7 +418,7 @@
     <h2>Get in Touch</h2>
     <p class="lead">Interested in collaboration, research positions or optimization projects? I'd be glad to hear from you.</p>
     <a class="contact__email" href="mailto:reza.ghorbanisaber@ugent.be"><i class="fa-solid fa-envelope"></i> reza.ghorbanisaber@ugent.be</a>
-    <p class="contact__cv"><a href="cv/RezaGhorbaniSaber_CV.pdf" data-goatcounter-click="cv-download" data-goatcounter-title="CV download (contact)" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> CV (PDF)</a></p>
+    <p class="contact__cv"><a href="cv/RezaGhorbaniSaber_CV_Academic.pdf" data-goatcounter-click="cv-download" data-goatcounter-title="Academic CV download (contact)" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Academic CV (PDF)</a><span>·</span><a href="cv/RezaGhorbaniSaber_CV.pdf" data-goatcounter-click="cv-download" data-goatcounter-title="Industry CV download (contact)" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Industry CV (PDF)</a></p>
     <p class="contact__aff"><i class="fa-solid fa-building-columns"></i> Ghent University &amp; Flanders Make · Ghent, Belgium</p>
     <div class="socials socials--center">
       <a href="https://scholar.google.com/citations?user=zcHJ3dAAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
@@ -426,7 +433,7 @@
 
 <footer class="footer">
   <div class="container footer__inner">
-    <p>© <span id="year">2026</span> Reza Ghorbani Saber · Last updated October 2026</p>
+    <p>© <span id="year">2026</span> Reza Ghorbani Saber · Last updated December 2026</p>
     <a href="#home" class="footer__top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
   </div>
 </footer>
